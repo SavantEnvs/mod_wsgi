@@ -1,0 +1,3 @@
+GET /x?status=201+Made&header=X-Out:yes&gen HTTP/1.1
+Host: example.org
+

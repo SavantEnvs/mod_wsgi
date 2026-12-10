@@ -1,0 +1,11 @@
+<Location /x>
+WSGIApplicationGroup %{SERVER}
+WSGICallableObject app
+WSGIPassAuthorization On
+WSGIScriptReloading Off
+WSGIChunkedRequest On
+WSGITrustedProxyHeaders X-Forwarded-For X-Forwarded-Host
+WSGITrustedProxies 10.0.0.0/8 127.0.0.1
+WSGIErrorOverride On
+WSGIMapHEADToGET Auto
+</Location>

@@ -1,0 +1,4 @@
+GET /digest/x HTTP/1.1
+Host: example.org
+Authorization: Digest username="short", realm="Digest Area", nonce="x", uri="/digest/x", response="0"
+

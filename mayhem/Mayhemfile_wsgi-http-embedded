@@ -1,0 +1,11 @@
+# One input = the raw bytes of one HTTP/1.x connection to Apache httpd with mod_wsgi loaded
+# (configuration: mayhem/wsgi/embedded.conf). The driver starts a fresh httpd per input.
+project: savantenvs/mod_wsgi
+target: wsgi-http-embedded
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/wsgi-http-embedded/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/wsgi_http embedded @@
+    afl: true
+    timeout: 10

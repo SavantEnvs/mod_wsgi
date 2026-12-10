@@ -1,0 +1,7 @@
+WSGITelemetryService udp:127.0.0.1:9999
+WSGITelemetryOptions interval=5
+WSGIServerMetrics On
+WSGISlowRequests 2
+WSGISocketRotation Off
+WSGIPythonHashSeed 0
+WSGISwitchInterval 0.005

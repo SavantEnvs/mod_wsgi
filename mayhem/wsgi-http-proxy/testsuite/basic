@@ -1,0 +1,9 @@
+GET /basic/x HTTP/1.1
+Host: example.org
+X-Forwarded-For: 10.1.2.3, 10.0.0.1
+X-Forwarded-Host: h.example
+X-Forwarded-Proto: https
+X-Forwarded-SSL: on
+X-Forwarded-HTTPS: on
+X-Script-Name: /app
+

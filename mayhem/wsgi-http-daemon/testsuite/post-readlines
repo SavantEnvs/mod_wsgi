@@ -1,0 +1,6 @@
+POST /readlines HTTP/1.1
+Host: example.org
+Content-Length: 4
+
+a
+b

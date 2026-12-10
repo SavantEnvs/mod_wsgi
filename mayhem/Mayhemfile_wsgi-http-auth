@@ -1,0 +1,10 @@
+# One input = the raw bytes of one HTTP/1.x connection to Apache httpd with mod_wsgi's auth providers configured (mayhem/wsgi/auth.conf). The driver starts a fresh httpd per input.
+project: savantenvs/mod_wsgi
+target: wsgi-http-auth
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/wsgi-http-auth/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/wsgi_http auth @@
+    afl: true
+    timeout: 10

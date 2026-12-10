@@ -1,0 +1,2 @@
+WSGIDaemonProcess d processes=2 threads=15 display-name=%{GROUP} user=nobody home=/tmp python-path=/a:/b maximum-requests=100 inactivity-timeout=10 request-timeout=5 graceful-timeout=3 queue-timeout=4 socket-timeout=6 listen-backlog=50 lang=en_US.UTF-8 locale=C header-buffer-size=8192 response-buffer-size=65536
+WSGIProcessGroup d

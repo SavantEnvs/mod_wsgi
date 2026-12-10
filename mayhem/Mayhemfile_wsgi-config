@@ -1,0 +1,10 @@
+# One input = an Apache configuration fragment of mod_wsgi directives, checked with apache2 -t with mod_wsgi loaded (directive handlers). The driver keeps only mod_wsgi directive and section lines.
+project: savantenvs/mod_wsgi
+target: wsgi-config
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/wsgi-config/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/wsgi_http config @@
+    afl: true
+    timeout: 10

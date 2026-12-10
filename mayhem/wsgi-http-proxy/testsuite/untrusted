@@ -1,0 +1,5 @@
+GET /untrusted/x HTTP/1.1
+Host: example.org
+X-Forwarded-For: 1.2.3.4
+X-Forwarded-Host: evil
+

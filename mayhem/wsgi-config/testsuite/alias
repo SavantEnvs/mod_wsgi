@@ -1,0 +1,3 @@
+WSGIScriptAlias /app /tmp/app.wsgi process-group=d application-group=%{GLOBAL} callable-object=app pass-authorization=On
+WSGIScriptAliasMatch ^/m/([^/]+) /tmp/$1.wsgi
+WSGIImportScript /tmp/a.wsgi process-group=%{GLOBAL} application-group=%{GLOBAL}

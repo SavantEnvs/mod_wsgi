@@ -1,0 +1,4 @@
+HEAD /x?file HTTP/1.1
+Host: example.org
+Range: bytes=0-10
+

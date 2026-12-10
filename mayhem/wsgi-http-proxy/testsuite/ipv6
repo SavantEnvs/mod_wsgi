@@ -1,0 +1,4 @@
+GET /trusted/x HTTP/1.1
+Host: example.org
+X-Forwarded-For: [::1]:80, garbage, 127.0.0.1
+

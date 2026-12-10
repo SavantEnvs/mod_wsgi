@@ -1,0 +1,4 @@
+GET /basic/x HTTP/1.1
+Host: example.org
+Authorization: Basic cmFpc2U6eA==
+

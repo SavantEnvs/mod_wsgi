@@ -1,0 +1,12 @@
+WSGIPythonOptimize 1
+WSGIRestrictEmbedded On
+WSGIRestrictStdin Off
+WSGIRestrictStdout Off
+WSGIRestrictSignal Off
+WSGIAcceptMutex default
+WSGILazyInitialization On
+WSGIVerboseDebugging Off
+WSGIDestroyInterpreter On
+WSGIPythonPath /a:/b
+WSGIPythonHome /usr
+WSGIApplicationGroup %{RESOURCE}

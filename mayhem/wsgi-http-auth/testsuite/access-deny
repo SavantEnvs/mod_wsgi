@@ -1,0 +1,3 @@
+GET /access/deny HTTP/1.1
+Host: example.org
+
